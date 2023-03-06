@@ -9,7 +9,7 @@ docker compose up
 
 4. Go to 
 ```
-http://localhost:5077
+http://localhost:8080
 ```
 
 From now on you just have to start the container in your docker desktop app and then open your localhost. 
