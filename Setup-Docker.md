@@ -1,13 +1,14 @@
 # Setup
-1. Pull the main branch. 
-2. Start your Docker App
+1. Pull the main branch.
+2. Follow the [User Secrets Set-up[User Secrets Set-up]]
+3. Start your Docker App
 
-3. Navigate to the project and write: 
+4. Navigate to the project and write: 
 ```powershell
 docker compose up
 ```
 
-4. Go to 
+5. Go to 
 ```
 http://localhost:8080
 ```
