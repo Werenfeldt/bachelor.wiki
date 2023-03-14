@@ -1,6 +1,6 @@
 # Setup
 1. Pull the main branch.
-2. Follow the [User Secrets Set-up[User Secrets Set-up]]
+2. Follow the [[User Secrets Set up|User Secrets Set up]]
 3. Start your Docker App
 
 4. Navigate to the project and write: 
